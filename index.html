@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knucklewood · VR gorilla game for Meta Quest (open beta)</title>
+  <meta name="description" content="A VR gorilla game you play with your arms. Run, leap and climb through a snowy forest, hang out online, mine glowing ore, dress up in 20 cosmetics, play Infection tag, and hunt your friends in Be The Monster. Open beta on SideQuest.">
+  <meta name="theme-color" content="#0b1730">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Knucklewood · VR gorilla game (open beta on SideQuest)">
+  <meta property="og:description" content="Swing, climb and slap your way through a snowy forest with your friends. Out now in open beta on SideQuest for Meta Quest.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Knucklewood, back to the top">
+      <img src="assets/img/icon-192.png" alt="" width="40" height="40">
+      <span>Knucklewood</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#play">Play</a>
+      <a href="#modes">Modes</a>
+      <a href="#monster">Be The Monster</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="https://sidequestvr.com/app/65419/knucklewood-vr">Download</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="moon" aria-hidden="true"></div>
+      <canvas class="snow" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <p class="pill"><span class="dot" aria-hidden="true"></span> Open beta · out now on SideQuest</p>
+        <h1 class="title" id="hero-title" aria-label="Knucklewood">
+          <span aria-hidden="true" style="--i:0">K</span><span aria-hidden="true" style="--i:1">N</span><span aria-hidden="true" style="--i:2">U</span><span aria-hidden="true" style="--i:3">C</span><span aria-hidden="true" style="--i:4">K</span><span aria-hidden="true" style="--i:5">L</span><span aria-hidden="true" style="--i:6">E</span><span aria-hidden="true" style="--i:7">W</span><span aria-hidden="true" style="--i:8">O</span><span aria-hidden="true" style="--i:9">O</span><span aria-hidden="true" style="--i:10">D</span>
+        </h1>
+        <p class="tagline">Be a gorilla. Swing, climb and slap your way through a snowy forest with your friends.</p>
+        <div class="cta">
+          <a class="btn btn-gold btn-lg pulse" href="https://sidequestvr.com/app/65419/knucklewood-vr">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download on SideQuest
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#modes">See the modes</a>
+        </div>
+        <p class="small">For Meta Quest 2, 3, 3S and Pro · up to 10 gorillas per server</p>
+      </div>
+
+      <picture class="gang">
+        <source media="(max-width: 700px)" srcset="assets/img/gorillas-mobile.jpg">
+        <img src="assets/img/gorillas.jpg" width="1800" height="636" alt="Three Knucklewood gorillas in a snowy pine forest: a green one in a propeller hat, a golden one with a crown and gold chain, and a purple one with a halo">
+      </picture>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>RUN</span><i>✦</i><span>CLIMB</span><i>✦</i><span>LEAP</span><i>✦</i><span>MINE</span><i>✦</i><span>DRESS UP</span><i>✦</i><span>TAG</span><i>✦</i><span>HIDE</span><i>✦</i><span>SURVIVE</span><i>✦</i>
+        <span>RUN</span><i>✦</i><span>CLIMB</span><i>✦</i><span>LEAP</span><i>✦</i><span>MINE</span><i>✦</i><span>DRESS UP</span><i>✦</i><span>TAG</span><i>✦</i><span>HIDE</span><i>✦</i><span>SURVIVE</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- PLAY WITH YOUR ARMS -->
+    <section class="section play" id="play">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">How it plays</p>
+          <h2 class="h2">Play with your <em>arms</em></h2>
+          <p class="lead">There's no walking with a thumbstick. Slap the ground and push to run, fling your arms to leap, and grab trees, rocks and logs to climb. You can even run along walls.</p>
+          <ul class="ticks">
+            <li>Arm-powered gorilla movement: run, jump and climb</li>
+            <li>Online play with up to 10 gorillas per server</li>
+            <li>A snowy world where the sun sets and the moon comes up</li>
+            <li>Snowball fights, name tags and custom names</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat reveal tilt"><b data-count="10">10</b><span>gorillas per server</span></div>
+          <div class="stat reveal tilt"><b data-count="20">20</b><span>cosmetics to collect</span></div>
+          <div class="stat reveal tilt"><b data-count="5">5</b><span>places to play</span></div>
+          <div class="stat reveal tilt"><b data-count="2" data-suffix=" min">2 min</b><span>monster rounds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODES -->
+    <section class="section modes" id="modes">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow">Five places to play</p>
+          <h2 class="h2">Pick your <em>jungle</em></h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal tilt">
+            <div class="media"><img src="assets/img/grove.jpg" width="1200" height="733" loading="lazy" alt="The snowy Grove with a red mushroom and the Shop's log cabin"></div>
+            <div class="body">
+              <span class="tag tag-blue">Online hangout</span>
+              <h3>The Grove</h3>
+              <p>Your home: a snowy forest clearing around the giant Elder Tree. Climb up to the treehouse, bounce off the red mushrooms and start a snowball fight at the snow fort.</p>
+            </div>
+          </article>
+          <article class="card reveal tilt">
+            <div class="media"><img src="assets/img/cosmetics.jpg" width="1400" height="1050" loading="lazy" alt="Gorillas wearing different cosmetics: beanies, top hats, crowns, Viking helmets, halos and hard hats"></div>
+            <div class="body">
+              <span class="tag tag-gold">Dress up</span>
+              <h3>The Shop</h3>
+              <p>Spend your coins on 20 cosmetics, from the Winter Beanie and the Viking Helm to the Flame Crown and the Diamond Crown. Everyone online sees what you're wearing.</p>
+            </div>
+          </article>
+          <article class="card reveal tilt">
+            <div class="media"><video muted loop playsinline preload="none" poster="assets/video/trader.jpg" data-src="assets/video/trader.mp4" aria-label="Selling ore to the Ore Trader for coins"></video></div>
+            <div class="body">
+              <span class="tag tag-green">Mining</span>
+              <h3>The Deep</h3>
+              <p>Grab a pickaxe and mine copper, iron, gold and crystal in the caves, then sell your haul to the Ore Trader. Just don't stay down there too long… something lives in the dark.</p>
+            </div>
+          </article>
+          <article class="card card-dark reveal tilt">
+            <div class="media"><video muted loop playsinline preload="none" poster="assets/video/monster.jpg" data-src="assets/video/monster.mp4" aria-label="The bloody monster runs at you with a chainsaw in the Backrooms"></video></div>
+            <div class="body">
+              <span class="tag tag-red">Multiplayer</span>
+              <h3>Be The Monster</h3>
+              <p>One player becomes the monster. Everyone else has two minutes to hide in the Backrooms, and every 30 seconds a ping gives away where you are.</p>
+            </div>
+          </article>
+          <article class="card card-lava reveal tilt">
+            <div class="media"><video muted loop playsinline preload="none" poster="assets/video/infection.jpg" data-src="assets/video/infection.mp4" aria-label="Yellow lava gorillas chasing you in Infection"></video></div>
+            <div class="body">
+              <span class="tag tag-orange">Multiplayer</span>
+              <h3>Infection</h3>
+              <p>Tag with lava gorillas. Get touched by one and you turn to lava too. Find the glowing mine entrance in the Grove.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BE THE MONSTER -->
+    <section class="section monster" id="monster">
+      <svg class="drips" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0h1440v26c-22 0-30 14-34 40-3 22-20 22-22 0-3-26-12-40-40-40-30 0-26 30-52 32-24 2-20-32-58-32-26 0-30 70-44 76-14 6-16-34-26-60-8-20-40-16-62-16-30 0-36 22-60 22s-24-22-58-22c-26 0-30 46-48 46s-14-46-44-46c-36 0-40 18-70 18-26 0-28-18-60-18-20 0-26 90-42 92-16 2-16-62-30-80-12-14-40-12-66-12-32 0-38 30-64 30s-28-30-60-30c-20 0-24 26-40 26s-20-26-48-26c-30 0-40 48-56 50-18 2-14-50-50-50-30 0-38 20-62 20-22 0-24-20-56-20-22 0-24 60-38 62-14 2-14-50-30-62-14-10-50 0-74 0V0z"/>
+      </svg>
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="pill pill-red"><span class="dot" aria-hidden="true"></span> Multiplayer · for older players</p>
+          <h2 class="h2 flicker">Be The <em>Monster</em></h2>
+          <p class="lead">One player is the monster. Everyone else has two minutes to survive the Backrooms. If the monster catches you, it pulls you apart.</p>
+          <ul class="ticks ticks-red">
+            <li>Rip off arms and heads, and the spine comes out too</li>
+            <li>Grab both sides of the chest and tear gorillas in half</li>
+            <li>Rev the chainsaw and slice straight through</li>
+            <li>Playing alone? Bots join in</li>
+          </ul>
+          <p class="warn">Heads up: it's gory (blood, guts and all), so it's for older players.</p>
+          <a class="btn btn-red btn-lg" href="https://sidequestvr.com/app/65419/knucklewood-vr">Play it on SideQuest</a>
+        </div>
+        <div class="phones reveal">
+          <figure class="phone p1"><video muted loop playsinline preload="none" poster="assets/video/chainsaw.jpg" data-src="assets/video/chainsaw.mp4" aria-label="A gorilla gets chainsawed in half"></video></figure>
+          <figure class="phone p2"><video muted loop playsinline preload="none" poster="assets/video/monster.jpg" data-src="assets/video/monster.mp4" aria-label="The monster attacks in the Backrooms"></video></figure>
+          <figure class="phone p3"><video muted loop playsinline preload="none" poster="assets/video/tear.jpg" data-src="assets/video/tear.mp4" aria-label="A gorilla is torn in half by its chest"></video></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DRESS UP + OG BADGE -->
+    <section class="section dress" id="shop">
+      <div class="wrap split">
+        <figure class="framed reveal tilt">
+          <img src="assets/img/shop.jpg" width="1200" height="733" loading="lazy" alt="Inside the Shop: wooden stalls full of hats and a round red rug">
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow">The Shop</p>
+          <h2 class="h2">Dress to <em>impress</em></h2>
+          <p class="lead">Mine ore, earn coins and spend them on 20 cosmetics, with Rare, Epic and Legendary pieces. Dye your fur, pick your name and show off.</p>
+          <div class="og">
+            <img class="og-badge" src="assets/img/og-badge.png" width="440" height="520" loading="lazy" alt="The OG Badge: a gold medal on a red and white rosette">
+            <div>
+              <h3>Get the OG Badge</h3>
+              <p>Play during the beta to unlock the OG Badge. After launch, nobody new can get it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-sec" id="gallery">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2 class="h2">Straight from the <em>game</em></h2>
+        </div>
+        <div class="gallery">
+          <button class="g g-wide reveal" type="button"><img src="assets/img/grove.jpg" loading="lazy" alt="The snowy Grove and the Shop's log cabin"></button>
+          <button class="g g-tall reveal" type="button"><img src="assets/img/still-monster.jpg" loading="lazy" alt="The bloody monster with its chainsaw, up close"></button>
+          <button class="g g-tall reveal" type="button"><img src="assets/img/still-chainsaw.jpg" loading="lazy" alt="A gorilla cut in half by the chainsaw"></button>
+          <button class="g g-wide reveal" type="button"><img src="assets/img/shop.jpg" loading="lazy" alt="Inside the Shop"></button>
+          <button class="g g-tall reveal" type="button"><img src="assets/img/still-lava.jpg" loading="lazy" alt="Infection: the lava gorillas are coming"></button>
+          <button class="g g-tall reveal" type="button"><img src="assets/img/still-trader.jpg" loading="lazy" alt="Selling ore to the Ore Trader for coins"></button>
+          <button class="g g-wide reveal" type="button"><img src="assets/img/monster-entrance.jpg" loading="lazy" alt="The mine that leads to Be The Monster"></button>
+          <button class="g g-wide reveal" type="button"><img src="assets/img/infection-entrance.jpg" loading="lazy" alt="The Infection mine entrance in the Grove"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="section install" id="install">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow">How to install</p>
+          <h2 class="h2">Get it in <em>4 steps</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal tilt">
+            <span class="num">1</span>
+            <h3>Turn on Developer Mode</h3>
+            <p>Sign in at <a href="https://developers.meta.com/horizon/">developers.meta.com/horizon</a> and make a free organization (any name). Then in the Meta Horizon phone app: Devices › your headset › Headset settings › Developer Mode › on.</p>
+          </li>
+          <li class="step reveal tilt">
+            <span class="num">2</span>
+            <h3>Set up SideQuest</h3>
+            <p>Install SideQuest (Advanced Installer) on your PC or Mac from <a href="https://sidequestvr.com">sidequestvr.com</a>. Plug in your headset with a USB-C cable and press Allow on "Allow USB debugging?".</p>
+          </li>
+          <li class="step reveal tilt">
+            <span class="num">3</span>
+            <h3>Get Knucklewood</h3>
+            <p>Open the Knucklewood page on SideQuest and install it to your headset.</p>
+            <a class="btn btn-gold btn-sm" href="https://sidequestvr.com/app/65419/knucklewood-vr">Open on SideQuest</a>
+          </li>
+          <li class="step reveal tilt">
+            <span class="num">4</span>
+            <h3>Play!</h3>
+            <p>In your headset: Library › the filter menu at the top right › Unknown Sources › Knucklewood. Agree to the rules on the first start and you're in.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="wrap narrow">
+        <div class="head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="h2">Questions?</h2>
+        </div>
+        <details class="reveal" open>
+          <summary>Which headsets does it work on?</summary>
+          <p>Meta Quest 2, Quest 3, Quest 3S and Quest Pro.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I play with my friends?</summary>
+          <p>Yes! In the Grove, the Shop and Infection you go online on your own and land in the same server as everyone else in that map, up to 10 gorillas. In Be The Monster you can create your own server or join a random one.</p>
+        </details>
+        <details class="reveal">
+          <summary>Is it scary?</summary>
+          <p>The Grove is chill. The Deep has something living in the dark, and Be The Monster is gory (blood, guts and all), so that mode is for older players.</p>
+        </details>
+        <details class="reveal">
+          <summary>Is the game finished?</summary>
+          <p>Not yet: Knucklewood is in open beta and new stuff keeps getting added. Playing now also gets you the OG Badge.</p>
+        </details>
+        <details class="reveal">
+          <summary>Why is it under "Unknown Sources"?</summary>
+          <p>Games installed from SideQuest don't come from the Meta Horizon Store, so your headset lists them under Unknown Sources in your Library.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final" aria-labelledby="final-title">
+      <canvas class="snow" aria-hidden="true"></canvas>
+      <img class="final-icon" src="assets/img/icon.jpg" width="512" height="512" loading="lazy" alt="">
+      <h2 class="h2" id="final-title">The gorillas are <em>waiting</em></h2>
+      <a class="btn btn-gold btn-xl pulse" href="https://sidequestvr.com/app/65419/knucklewood-vr">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download on SideQuest
+      </a>
+      <p class="small">Open beta · Meta Quest 2, 3, 3S and Pro</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/img/icon-192.png" alt="" width="36" height="36"><span>Knucklewood</span></a>
+      <p>© <span id="year">2026</span> Knucklewood. A VR gorilla game for Meta Quest.</p>
+      <p class="credits">Credits: the gorilla is "<a href="https://sketchfab.com/3d-models/player-model-rigged-2b8a3516ead048f98def65616feef96f">Player Model (Rigged)</a>" by SlackszVr, and the monster comes from the "<a href="https://sketchfab.com/3d-models/gorilla-tag-monster-pack-a60180db7df840cfbd9f3161c2037467">Gorilla Tag Monster Pack</a>" by Gray!?, Tomzap27 and Klombogt. Both are used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and changed for the game. Font: Lilita One by Juan Montoreano (SIL Open Font License).</p>
+      <p class="fine">Knucklewood is an independent game. It isn't affiliated with or endorsed by Gorilla Tag, Another Axiom, Meta or SideQuest.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Picture viewer">
+    <img alt="">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous picture">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next picture">›</button>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
